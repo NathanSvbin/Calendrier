@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6b8d5">
+  <title>Le calendrier d'Alycia 🎀</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sparkles" aria-hidden="true">✦　 ˚　✧　　　♡　　✦　　　˚　✧　　♡</div>
+  <header class="hero">
+    <div class="topline"><span>✧ ÉDITION SPÉCIALE ✧</span><span>NOËL 2026</span></div>
+    <div class="bow" aria-hidden="true">🎀</div>
+    <p class="eyebrow">24 jours • 24 surprises • 100% Alycia</p>
+    <h1>Le calendrier<br><em>d'Alycia</em></h1>
+    <p class="intro">Un petit cadeau chaque jour, rien que pour toi.<br>De la musique, des souvenirs et plein de surprises ♡</p>
+    <div class="countdown" id="countdown">La magie commence le 1er décembre ✨</div>
+  </header>
+
+  <main>
+    <section class="calendar-section">
+      <div class="section-heading"><span>♡</span><div><h2>Ouvre ta surprise</h2><p>Une nouvelle case chaque jour à partir du 1er décembre.</p></div><span>♡</span></div>
+      <div class="calendar" id="calendar" aria-label="Calendrier de l'Avent"></div>
+      <div class="legend"><span><i class="dot open"></i> Déjà ouverte</span><span><i class="dot today"></i> Aujourd'hui</span><span><i class="dot locked"></i> À venir</span></div>
+    </section>
+    <section class="note"><div class="note-icon">💌</div><div><h3>Un petit mot</h3><p>Ce calendrier a été préparé spécialement pour toi. Prends le temps de profiter de chaque surprise. Joyeux mois de décembre, Alycia !</p></div></section>
+  </main>
+
+  <footer>Fait avec ♡ spécialement pour Alycia <span>✧</span></footer>
+
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <article class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close" id="closeModal" aria-label="Fermer">×</button>
+      <div class="modal-ribbon">🎀 SURPRISE DU JOUR 🎀</div>
+      <div class="modal-art" id="modalArt">♡</div>
+      <p class="modal-day" id="modalDay">1 DÉCEMBRE</p>
+      <h2 id="modalTitle">Une surprise t'attend</h2>
+      <div class="modal-content" id="modalContent"></div>
+      <div class="modal-links" id="modalLinks"></div>
+      <button class="got-it" id="markOpened">C'est trop chou ♡</button>
+    </article>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
