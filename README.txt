@@ -1,31 +1,19 @@
 LE CALENDRIER D'ALYCIA
-======================
 
-Fichiers :
-- index.html : calendrier destiné à Alycia.
-- preview.html : page de test séparée qui déverrouille les 24 cases.
-  Elle n'est volontairement liée nulle part depuis index.html.
-- data.csv : contenu des surprises. La colonne id correspond au jour du mois.
-- style.css : styles.
-- script.js : interactions et déverrouillage par date.
-
-Lancer en local :
+Lancer le site en local :
 1. Décompresser le dossier.
-2. Ouvrir un terminal dans ce dossier.
+2. Ouvrir un terminal dans le dossier calendrier_alycia.
 3. Lancer : python -m http.server 8000
-4. Ouvrir http://localhost:8000/
+4. Ouvrir : http://localhost:8000/
 
-Pour tester : ouvrir directement http://localhost:8000/preview.html
-La page principale ne possède aucun bouton ni paramètre permettant d'activer l'aperçu.
+Pour tester les 24 cases sans attendre les dates :
+http://localhost:8000/preview.html
+La page d'aperçu est séparée et n'est pas accessible depuis le calendrier principal.
 
-Le calendrier utilise décembre 2026. Les cases se déverrouillent à leur date.
-Les surprises sont mélangées pour alterner musique, films, quiz, PSG et Robux.
+Personnalisation :
+- data.csv contient les 24 surprises et leurs liens.
+- Pour les cadeaux Robux, renseigner la colonne robux_code avec les codes réels.
+- Les liens vidéo/films utilisent un seul lien dans video_url.
+- Les jeux et questionnaires sont intégrés dans script.js : quiz PSG (10 questions), quiz de personnalité Monster High et Barbie (10 questions chacun), jeu Monster High (12 questions), blind test (10 titres) et quiz emojis (10 titres).
 
-CSV :
-- id : jour (1 à 24)
-- video_url : lien vidéo / bande-annonce
-- image_url : laissé vide volontairement (aucune image dans les cartes)
-- external_url : lien complémentaire (Spotify, plateforme, etc.)
-- robux_code : à compléter manuellement avec les codes cadeaux réels.
-
-Vérifier les liens et ajouter les codes Roblox avant livraison.
+Le calendrier est configuré pour décembre 2026.
