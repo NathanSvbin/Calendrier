@@ -14,6 +14,6 @@ Personnalisation :
 - data.csv contient les 24 surprises et leurs liens.
 - Pour les cadeaux Robux, renseigner la colonne robux_code avec les codes réels.
 - Les liens vidéo/films utilisent un seul lien dans video_url.
-- Les jeux et questionnaires sont intégrés dans script.js : quiz PSG (10 questions), quiz de personnalité Monster High et Barbie (10 questions chacun), jeu Monster High (12 questions), blind test (10 titres) et quiz emojis (10 titres).
+- Les jeux et questionnaires sont intégrés dans script.js : quiz PSG (10 questions), quiz de personnalité Monster High et Barbie (10 questions chacun), jeu Monster High (12 questions), blind test (10 phrases énigmatiques) et quiz emojis (10 énigmes), les deux avec 4 artistes au choix. La playlist (case 10) est dans script.js (playlistLinks).
 
 Le calendrier est configuré pour décembre 2026.
